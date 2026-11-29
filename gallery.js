@@ -470,11 +470,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Map of page names to album IDs (page name is derived from the filename without extension)
 const albumIds = {
-    'index': '7LLqlEz',          // Existing home gallery
-    'sketchbook': '3y23c8O', // Placeholder for sketchbook
-    'concept_art': '7LLqlEz',   // Placeholder for concept art
-    'animation': 'ODraTKQ',
-    '3d': '7LLqlEz' // 3D page uses same album as home by default; can be customized
+    'index': 'ZOQ9bYR',          // Existing home gallery
+    'sketchbook': 'WVZjGSa', // Placeholder for sketchbook
+    'concept_art': 'omBkkOh',   // Placeholder for concept art
+    'animation': 'i4DOhV3',
+    '3d': 'ELuEykW' // 3D page uses same album as home by default; can be customized
 };
 
 // Get current page name from URL
