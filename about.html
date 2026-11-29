@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Art Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="header-content">
+        <button id="menu-toggle" class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <h1>Art Portfolio</h1>
+        <button id="theme-toggle">🌙</button>
+    </div>
+</header>
+
+<!-- Sidebar Navigation -->
+<nav id="sidebar">
+    <div class="sidebar-header">
+        <button id="close-sidebar">&times;</button>
+    </div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sketchbook.html">Sketchbook</a></li>
+        <li><a href="concept_art.html">Concept Art</a></li>
+        <li><a href="animation.html">Animation</a></li>
+        <li><a href="3d.html">3D</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<!-- Overlay -->
+<div id="sidebar-overlay"></div>
+<main>
+    <section class="about-section">
+        <h2>About the Artist</h2>
+        <div class="bio">
+            <div class="bio-text">
+                <p>Hey, I’m Ruy, an artist and animator!</p>
+                <p>Currently learning Blender, familiar with Adobe Creative Suite.</p>
+                <p>I also enjoy other arts/crafts such as crocheting, sewing, and scrapbooking.</p>
+            </div>
+            <div class="bio-image">
+                <div class="placeholder-image">Artist Image</div>
+            </div>
+        </div>
+        
+        <div class="art-statement">
+            <h3>Artistic Statement</h3>
+            <p>If the concept is absurd, I want to make it. I love exploring different moods and topics with experimental films.</p>
+        </div>
+        
+        <div class="exhibitions">
+            <h3>Accomplishments</h3>
+            <ul>
+                <li>Adobe After Effects Certified</li>
+                <li>VASE (Visual Art Scholastic Event) State 2x</li>
+                <li>UIL 6A State Traditional Animation Second Place Ranking (Awarded for 2D animated film, “Finder”, a fish dating commercial parody of Tinder.)</li>
+                <li>UIL 6A State Traditional Animation Runner up Finalist (Awarded for 2D animated film, “Flight Risk”, a story about a bird that crashes into a window, gets brain damage that enables it to speak human, and then has to pay off hospital bills.)</li>
+                <li>UIL 6A State Traditional Animation Third Place Ranking (Awarded for 2D animated musical, “5 Stages of Sandwich", comically describing the 5 stages of grief through a fallen sandwich.)</li>
+                <li>All American High School Film Festival 2025 (“5 Stages of Sandwich” admitted as Official Selection in Animation Category)   </li>
+            </ul>
+        </div>
+    </section>
+    
+    <!-- Contact section removed as per request -->
+    
+    <script>
+    // Contact form handling
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formStatus = document.getElementById('form-status');
+        const formData = new FormData(this);
+        const data = Object.fromEntries(formData);
+        
+        // Simple validation
+        if (!data.name || !data.email || !data.message) {
+            formStatus.textContent = 'Please fill in all fields';
+            formStatus.className = 'error';
+            return;
+        }
+        
+        // Email validation
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(data.email)) {
+            formStatus.textContent = 'Please enter a valid email address';
+            formStatus.className = 'error';
+            return;
+        }
+        
+        // Simulate form submission (replace with actual backend integration)
+        formStatus.textContent = 'Sending...';
+        formStatus.className = '';
+        
+        setTimeout(() => {
+            formStatus.textContent = 'Thank you! Your message has been sent.';
+            formStatus.className = 'success';
+            this.reset();
+        }, 1000);
+    });
+    </script>
+
+</main>
+<footer>
+    <p>&copy; 2025 Art Portfolio</p>
+</footer>
+    <script src="gallery.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>
